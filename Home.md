@@ -1,6 +1,6 @@
 # ILLUMinator
 
-**Latest version: 0.5.5**
+**Latest version: 0.5.6**
 
 ILLUMinator is a photo editor for Lytro ILLUM and first generation Lytro cameras. It can import libraries from Lytro Desktop. It runs as a desktop app (Windows, macOS, Linux) and in a web browser.
 
