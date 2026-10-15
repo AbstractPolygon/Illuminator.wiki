@@ -1,6 +1,6 @@
 # ILLUMinator
 
-**Latest version: 0.5.18**
+**Latest version: 0.5.19**
 
 <img width="1920" alt="ILLUMinator with a photo open and keyframes in the keyframe editor" src="https://github.com/user-attachments/assets/5b8ec554-7b05-4de3-8464-a2a44a2cd03e" />
 
@@ -12,7 +12,7 @@ Because a Lytro photo is a light field, it keeps working like a camera after the
 
 - [[Getting Started]]: install, open your first photo, find your way around
 - [[Library and Albums]]: where photos and edits are kept, organizing with albums
-- [[Importing]]: from the camera, from Lytro Desktop, from files
+- [[Importing]]: from Lytro Desktop, from files
 - [[Editing]]: the photo viewer, and every panel:
   [[Crop]] · [[Process]] · [[Local Adjustments]] · [[Camera]] · [[Details]] · [[Optics]] · [[Animation]] · [[Render]]
 - [[Exporting]]: stills, full resolution renders and videos
