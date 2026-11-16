@@ -1,1 +1,1 @@
-Illuminator 0.7.13 · © AbstractPolygon, LLC · [PolyForm Shield 1.0.0](https://github.com/AbstractPolygon/Illuminator/blob/main/LICENSE.md)
+Illuminator 0.7.14 · © AbstractPolygon, LLC · [PolyForm Shield 1.0.0](https://github.com/AbstractPolygon/Illuminator/blob/main/LICENSE.md)
