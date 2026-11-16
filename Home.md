@@ -1,6 +1,6 @@
 # Illuminator
 
-**Latest version: 0.7.29**
+**Latest version: 0.7.30**
 
 <img width="1920" alt="Illuminator with a photo open and keyframes in the keyframe editor" src="https://github.com/user-attachments/assets/5b8ec554-7b05-4de3-8464-a2a44a2cd03e" />
 
@@ -17,11 +17,11 @@ Because a Lytro photo is a light field, it keeps working like a camera after the
   - [[Histogram and Info]]
   - [[Retouch]]
   - [[Crop]]
+  - [[Details]]
+  - [[Optics]]
   - [[Process]]
   - [[Local Adjustments]]
   - [[Camera]]
-  - [[Details]]
-  - [[Optics]]
   - [[Animation]]
   - [[Render]]
   - [[Microlens Grid]]
