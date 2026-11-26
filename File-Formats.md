@@ -1,5 +1,15 @@
 # File Formats
 
+## Photos Illuminator opens
+
+- **Light fields**: Lytro first generation and ILLUM (`.LFR`, `.LFP`, `.RAW`) and Light L16 (`.LRI`).
+- **Camera raws** from Canon, Nikon, Sony, Panasonic, Fujifilm, Olympus and OM System, Pentax, Samsung, Leica, Hasselblad, Phase One, Sigma and DNG files from phones,
+  drones and other cameras (read by LibRaw). Not read: Nikon High Efficiency NEF, GoPro GPR and JPEG XL compressed DNG.
+- **Pictures**: JPEG, PNG, WebP, AVIF, GIF and BMP (HEIC where the browser reads it).
+
+A camera raw or picture has no depth of its own: Depth Anything V2 Small (Settings > Depth models) measures one when it opens, so focus, aperture and bokeh work on it. Its
+viewpoint cannot move. In a folder, a JPEG with the same name as a raw beside it is that raw's copy and is left out, and an `.xmp` file with the photo's name is kept with it.
+
 ## The library: `library.json`
 
 ```json
