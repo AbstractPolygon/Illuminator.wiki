@@ -1,6 +1,6 @@
 # Illuminator
 
-**Latest version: 0.7.73**
+**Latest version: 0.7.74**
 
 <img width="1920" alt="Illuminator with a photo open and keyframes in the keyframe editor" src="https://github.com/user-attachments/assets/5b8ec554-7b05-4de3-8464-a2a44a2cd03e" />
 
